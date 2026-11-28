@@ -45,7 +45,7 @@ Requires Node.js ≥ 22.19 and Harness Desktop 0.2.2-rc.1. Quit Harness complete
 Install straight from this repository:
 
 ```
-dsh plugin --profile desktop add github:Dreaminglightning/deepseek-ai-dsh-canvas-1.0.1
+dsh plugin --profile web add github:Dreaminglightning/dsh-canvas-adapted
 ```
 
 If `dsh` is not on your `PATH`, replace it with the CLI shipped inside Harness: `<Harness install dir>\resources\runtime\cli\bin\dsh.cmd`.
@@ -53,7 +53,7 @@ If `dsh` is not on your `PATH`, replace it with the CLI shipped inside Harness: 
 Installing from the repository pulls dependencies on first run, and `better-sqlite3` is a native module — on a machine without build tools, download the tarball and install it by path instead:
 
 ```
-dsh plugin --profile desktop add "C:\path\to\deepseek-ai-dsh-canvas-1.0.1.tgz"
+dsh plugin --profile web add "C:\path\to\dsh-canvas-1.0.1.tgz"
 ```
 
 Installing over an older version upgrades in place; existing canvas data is kept. Restart Harness afterwards. The sidebar should show a **画布** (Canvas) entry.
@@ -61,7 +61,7 @@ Installing over an older version upgrades in place; existing canvas data is kept
 Uninstall:
 
 ```powershell
-dsh plugin --profile desktop remove @deepseek-ai/dsh-canvas
+dsh plugin --profile web remove @deepseek-ai/dsh-canvas
 ```
 
 Full instructions, including how to verify the install and how to roll back, are in [docs/安装说明.md](docs/安装说明.md) (Chinese).

@@ -1,0 +1,97 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792743675759,
+      "tag": "0000_luxuriant_jackal",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792832302487,
+      "tag": "0001_polite_whistler",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792842801619,
+      "tag": "0002_open_baron_strucker",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1792842996660,
+      "tag": "0003_absurd_chameleon",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1792846890058,
+      "tag": "0004_tranquil_legion",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1792898133816,
+      "tag": "0005_natural_morlocks",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1792911949924,
+      "tag": "0006_abnormal_doomsday",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1792921290650,
+      "tag": "0007_chubby_molly_hayes",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1793400000000,
+      "tag": "0008_dialogue_tree",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1793400100000,
+      "tag": "0009_main_edge_unique",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1793400200000,
+      "tag": "0010_unify_node_kind",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1793400300000,
+      "tag": "0011_node_answer_preview",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1793400400000,
+      "tag": "0012_node_instruction",
+      "breakpoints": true
+    }
+  ]
+}

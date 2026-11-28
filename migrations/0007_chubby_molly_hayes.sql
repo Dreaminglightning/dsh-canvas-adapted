@@ -1,0 +1,1 @@
+ALTER TABLE `tasks` ADD `include_linked` integer;

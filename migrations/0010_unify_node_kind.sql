@@ -1,0 +1,21 @@
+-- 0010_unify_node_kind.sql
+--
+-- 节点不再分类型（material / text / output / summary → 统一）。
+--
+-- 为什么只 UPDATE 不删列：
+--   1. SQLite 删列要重建表，而这个库里 `nodes` 被 `attachments` 等表以
+--      ON DELETE CASCADE 引用 —— 重建顺序一旦不对就会连带删数据
+--      （以前踩过 DROP TABLE nodes 把附件一起删掉）。
+--   2. 列留着不读，成本只是一个文本字段；删列的风险远大于收益。
+--
+-- 归一成 'text' 而不是 'note'：'text' 是列的默认值，也是
+-- `nodes.create()` 现在的固定写法（见 services/nodes.ts），保持同一口径。
+--
+-- 幂等：`WHERE kind <> 'text'` 让重复执行改动数为 0。
+--
+-- 注意：本文件只有一条语句，不需要语句分隔符。
+-- 也**不要**在注释里写出那个分隔符字面量 —— drizzle 是无脑按它切分文件的，
+-- 写在注释里同样会被切开，于是前半截变成"只有注释、没有语句"的块并报
+-- `The supplied SQL string contains no statements`。（这个坑刚踩过。）
+
+UPDATE nodes SET kind = 'text' WHERE kind <> 'text';

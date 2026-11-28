@@ -1,0 +1,1 @@
+ALTER TABLE `tasks` ADD `scenario` text DEFAULT 'summarize' NOT NULL;

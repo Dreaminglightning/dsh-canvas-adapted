@@ -1,0 +1,41 @@
+{
+  "name": "@deepseek-ai/dsh-canvas",
+  "version": "1.0.1",
+  "description": "Canvas plugin for DeepSeek Harness: 画布节点 = 对话位置，节点之间用主根/副根继承上下文；新增侧边栏 Markdown/LaTeX 阅读器与节点级 NODE.md 规范（适配 Harness 0.2.2-rc.1）",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "migrations",
+    "ui",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "drizzle-orm": "^0.45.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1",
+    "zod": "^4.4.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}
